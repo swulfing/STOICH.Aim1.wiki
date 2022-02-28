@@ -1,0 +1,43 @@
+Hey everyone! 
+
+We have a lot to accomplish before our next meeting on March 11. The biggest goal to hit before March 11 is to standardize our other parameters. We all need to work together on this - it would take one person a long time but we can split the work up and it should be relatively easy, just make sure to start early and give yourself time to complete this. Keep in mind that your assigned dataset may not have all of these. That's ok. 
+
+# Parameters to keep and how to name them:
+## ions 
+* CHLORIDE
+* SULFATE
+* CALCIUM
+* MAGNESIUM
+* SODIUM
+* POTASSIUM
+* IRON
+* MANGANESE
+
+## forms of C,N,P
+### This might be the hardest part. You will need to look at your dataset to determine which forms are available. Naming structure will be to abbreviate in all caps, e.g., total kjeldahl nitrogen == TKN; total particulate phosphorus == TPP; total carbon == TC. For ammonium, ammonia, and nitrite, I think it will be best to use the form like our 3 main parameters. So NH4 as N, NH3 as N, and NO2 as N. **Note: _you may need to convert_ these things to _as N_.** Sometimes they are reported as the compound. You might need to look at metadata to determine, but also check units column, sometimes it will tell you there, e.g., "NH4 as N" vs. "NH4 as NH4."
+* DOC (already standardized)
+* NO3 AS N (already standardized)
+* PO4 AS P (already standardized)
+
+## other things
+* TEMP
+* SP_COND
+* DO
+* CHLA
+* pH
+
+# If you have time, please convert units. Everything should be mg/L except TEMP will be "deg_C", SP_COND will be "uS/cm", and pH is unitless. 
+
+# When you are finished, save the new dataset as "NAME_1.csv" in the [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder, i.e., do not overwrite the dataset that is in there, rather make a new one, e.g., EU_1.csv. 
+
+
+# Assignments:
+### Datasets found in [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder
+### Metadata found in [Data/Metadata](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/Metadata)
+* Uche - NRC.csv
+* Daniel - EU.csv
+* Sophie - LAGOS.csv and LTER.csv (you get 2, but these are much more straightforward than NRC and EU!)
+* Linnea - NEON.csv + need to download another NEON dataset to get more parameters + standardize the 8 datasets that Daniel sent a couple weeks ago.
+* All - save your workflow scripts to the [Data/Dataset_Creation](https://github.com/swulfing/STOICH.Aim1/tree/main/Code/Dataset_Creation) folder and write a little blog post of work completed or any issues that are preventing you from working to our wiki page. Include your name and the date when you write that. Please write that post by the end of the day March 10, so that I can get my report to Reilly before our Friday meeting. 
+
+Thanks all! I hope things go smoothly and splitting the work up like this helps. If you have a better idea, please let me know!!
