@@ -28,9 +28,9 @@ This might be the hardest part. You will need to look at your dataset to determi
 * CHLA
 * pH
 
-## If you have time, please convert units. Everything should be mg/L except TEMP will be "deg_C", SP_COND will be "uS/cm", and pH is unitless. 
+If you have time, please convert units. Everything should be mg/L except TEMP will be "deg_C", SP_COND will be "uS/cm", and pH is unitless. 
 
-## When you are finished, save the new dataset as "NAME_1.csv" in the [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder, i.e., do not overwrite the dataset that is in there, rather make a new one, e.g., EU_1.csv. 
+When you are finished, save the new dataset as "NAME_1.csv" in the [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder, i.e., do not overwrite the dataset that is in there, rather make a new one, e.g., EU_1.csv. 
 
 
 ## Assignments:
@@ -40,6 +40,10 @@ This might be the hardest part. You will need to look at your dataset to determi
 * Daniel - EU.csv
 * Sophie - LAGOS.csv and LTER.csv (you get 2, but these are much more straightforward than NRC and EU!)
 * Linnea - NEON.csv + need to download another NEON dataset to get more parameters + standardize the 8 datasets that Daniel sent a couple weeks ago.
-* All - save your workflow scripts to the [Data/Dataset_Creation](https://github.com/swulfing/STOICH.Aim1/tree/main/Code/Dataset_Creation) folder and write a little blog post of work completed or any issues that are preventing you from working to our wiki page. Include your name and the date when you write that. Please write that post by the end of the day March 10, so that I can get my report to Reilly before our Friday meeting. 
+* All - save your workflow scripts to the [Data/Dataset_Creation](https://github.com/swulfing/STOICH.Aim1/tree/main/Code/Dataset_Creation) folder and write a little blog post of work completed or any issues that are preventing you from working to our wiki page. Include your name and the date when you write that. Please write that post by the end of the day March 10, so that I can get my report to Reilly before our Friday meeting. The way to write is to click the edit button on this page. Don't delete any text, but put your update below this text. An example is inlcuded at the bottom.
 
 Thanks all! I hope things go smoothly and splitting the work up like this helps. If you have a better idea, please let me know!!
+
+##Updates for Assignment 1:
+Linnea 02/28/2022: today I created this assignment. After I complete my work, I will update the team here with how things went 😃  
+
