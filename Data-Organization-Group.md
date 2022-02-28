@@ -4,8 +4,8 @@ Hey everyone!
 
 We have a lot to accomplish before our next meeting on March 11. The biggest goal to hit before March 11 is to standardize our other parameters. We all need to work together on this - it would take one person a long time but we can split the work up and it should be relatively easy, just make sure to start early and give yourself time to complete this. Keep in mind that your assigned dataset may not have all of these. That's ok. 
 
-# Parameters to keep and how to name them:
-## ions 
+##  Parameters to keep and how to name them:
+### ions 
 * CHLORIDE
 * SULFATE
 * CALCIUM
@@ -15,25 +15,25 @@ We have a lot to accomplish before our next meeting on March 11. The biggest goa
 * IRON
 * MANGANESE
 
-## forms of C,N,P
-### This might be the hardest part. You will need to look at your dataset to determine which forms are available. Naming structure will be to abbreviate in all caps, e.g., total kjeldahl nitrogen == TKN; total particulate phosphorus == TPP; total carbon == TC. For ammonium, ammonia, and nitrite, I think it will be best to use the form like our 3 main parameters. So NH4 as N, NH3 as N, and NO2 as N. **Note: _you may need to convert_ these things to _as N_.** Sometimes they are reported as the compound. You might need to look at metadata to determine, but also check units column, sometimes it will tell you there, e.g., "NH4 as N" vs. "NH4 as NH4."
+### forms of C,N,P
+This might be the hardest part. You will need to look at your dataset to determine which forms are available. Naming structure will be to abbreviate in all caps, e.g., total kjeldahl nitrogen == TKN; total particulate phosphorus == TPP; total carbon == TC. For ammonium, ammonia, and nitrite, I think it will be best to use the form like our 3 main parameters. So NH4 as N, NH3 as N, and NO2 as N. **Note: _you may need to convert_ these things to _as N_.** Sometimes they are reported as the compound. You might need to look at metadata to determine, but also check units column, sometimes it will tell you there, e.g., "NH4 as N" vs. "NH4 as NH4."
 * DOC (already standardized)
 * NO3 AS N (already standardized)
 * PO4 AS P (already standardized)
 
-## other things
+### other things
 * TEMP
 * SP_COND
 * DO
 * CHLA
 * pH
 
-# If you have time, please convert units. Everything should be mg/L except TEMP will be "deg_C", SP_COND will be "uS/cm", and pH is unitless. 
+## If you have time, please convert units. Everything should be mg/L except TEMP will be "deg_C", SP_COND will be "uS/cm", and pH is unitless. 
 
-# When you are finished, save the new dataset as "NAME_1.csv" in the [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder, i.e., do not overwrite the dataset that is in there, rather make a new one, e.g., EU_1.csv. 
+## When you are finished, save the new dataset as "NAME_1.csv" in the [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder, i.e., do not overwrite the dataset that is in there, rather make a new one, e.g., EU_1.csv. 
 
 
-# Assignments:
+## Assignments:
 ### Datasets found in [Data/other_vars_datasets](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) folder
 ### Metadata found in [Data/Metadata](https://github.com/swulfing/STOICH.Aim1/tree/main/Data/Metadata)
 * Uche - NRC.csv
