@@ -47,4 +47,5 @@ Thanks all! I hope things go smoothly and splitting the work up like this helps.
 ## Updates for Assignment 1:
 Linnea 02/28/2022: today I created this assignment. After I complete my work, I will update the team here with how things went 😃  
 
-Sophie 03/04/2022: Hi all. Working on this but was just wondering if we're including things like collection date, lake IDs, lat/lon stuff?
+Sophie 03/04/2022: Hi all. Working on this but was just wondering if we're including things like collection date, lake IDs, lat/lon stuff? 
+--------Hey! this is Linnea 3/7 - thanks for asking this Sophie! So the datasets located in this [folder] https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets) contain column headers LAT, LON, SITE_ID, ECO_TYPE, DATE_COL, VARIABLE, RESULT, UNIT. Please keep all headers the same. Your job is to filter the datasets to keep the variables discussed above in the post and to standardize units. No need to change anything else or work with the raw datasets if you don't have to. I've already put in a lot of work to make these "tidy" datasets :) 
