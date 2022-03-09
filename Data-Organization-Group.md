@@ -49,3 +49,5 @@ Linnea 02/28/2022: today I created this assignment. After I complete my work, I 
 
 Sophie 03/04/2022: Hi all. Working on this but was just wondering if we're including things like collection date, lake IDs, lat/lon stuff? 
 --------Hey! this is Linnea 3/7 - thanks for asking this Sophie! So the datasets located in this folder: https://github.com/swulfing/STOICH.Aim1/tree/main/Data/other_vars_datasets contain column headers LAT, LON, SITE_ID, ECO_TYPE, DATE_COL, VARIABLE, RESULT, UNIT. Please keep all headers the same. Your job is to filter the datasets to keep the variables discussed above in the post and to standardize units. No need to change anything else or work with the raw datasets if you don't have to. I've already put in a lot of work to make these "tidy" datasets :) 
+
+Daniel Gschwentner 03/09/2022: Edited the data but kept in extra variables such as total organic N, total oxidised N, total inorganic N: no partiuclate data in this data set. Let me know if I should kick the supplementary N variables....
