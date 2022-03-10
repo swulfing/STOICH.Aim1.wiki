@@ -56,3 +56,5 @@ Sophie Wulfing 03/09/2022: ^ I also kept other N and P variables. Used field pH 
 
 Daniel Gschwentner 04/09/2022: ^ To echo Sophie's point, I did a similar thing with NO3, NO2, NH4 and NH3 and converted them to NO4 as N, etc using the weights. For any form of total N or P, I assumed that it was TN as N, etc.
 Also, I converted NO3 mg/L to NO3 as N in EU data set; I was unsure whether this was already standardised as the name in the data set did not imply so; @Linnea could you confirm that NO3 in EU needed converting to NO3 as N? If not, I can easily change...
+
+Linnea 03/10 -- Thanks @Daniel and @Sophie for bringing this up. The NO3 as N, PO4 as P data were already standardized to as N and as P in all the datasets. If you could amend your code and resave the datasets when you have time that would be super helpful! Thank you!!
