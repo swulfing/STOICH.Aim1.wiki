@@ -58,3 +58,5 @@ Daniel Gschwentner 04/09/2022: ^ To echo Sophie's point, I did a similar thing w
 Also, I converted NO3 mg/L to NO3 as N in EU data set; I was unsure whether this was already standardised as the name in the data set did not imply so; @Linnea could you confirm that NO3 in EU needed converting to NO3 as N? If not, I can easily change...
 
 Linnea 03/10 -- Thanks @Daniel and @Sophie for bringing this up. The NO3 as N, PO4 as P data were already standardized to as N and as P in all the datasets. If you could amend your code and resave the datasets when you have time that would be super helpful! Thank you!! 
+
+Daniel 04/09/2022 ^ @Linnea: re-ran code and uploaded data with fix for NO3 as N. Thanks!
