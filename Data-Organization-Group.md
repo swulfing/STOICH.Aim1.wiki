@@ -53,3 +53,5 @@ Sophie 03/04/2022: Hi all. Working on this but was just wondering if we're inclu
 Daniel Gschwentner 03/09/2022: Edited the data but kept in extra variables such as total organic N, total oxidised N, total inorganic N: no partiuclate data in this data set. Let me know if I should kick the supplementary N variables....
 
 Sophie Wulfing 03/09/2022: ^ I also kept other N and P variables. Used field pH measurements. If the metadata didn't explicitly say units were "no3 as n" I assumed they were just the no3 weights and converted them.
+
+Daniel Gschwentner 04/09/2022: ^ To echo Sophie's point, I did a similar thing with NO3, NO2, NH4 and NH3 and converted them to NO4 as N, etc using the weights. For any form of total N or P, I assumed that it was TN as N, etc.
