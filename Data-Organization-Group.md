@@ -60,3 +60,5 @@ Also, I converted NO3 mg/L to NO3 as N in EU data set; I was unsure whether this
 Linnea 03/10 -- Thanks @Daniel and @Sophie for bringing this up. The NO3 as N, PO4 as P data were already standardized to as N and as P in all the datasets. If you could amend your code and resave the datasets when you have time that would be super helpful! Thank you!! 
 
 Daniel 04/09/2022 ^ @Linnea: re-ran code and uploaded data with fix for NO3 as N. Thanks!
+
+Linnea 03/10/22: Completed formatting NEON and data from EDIC that Daniel sent via email on 2-16. Only 2 of those 8 datasets were appropriate for our use. I confirmed with Uche that he is working on this assignment today. Next steps for data organization team will be to determine minimum observations per site. 
