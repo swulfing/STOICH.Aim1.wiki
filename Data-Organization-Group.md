@@ -62,3 +62,14 @@ Linnea 03/10 -- Thanks @Daniel and @Sophie for bringing this up. The NO3 as N, P
 Daniel 04/09/2022 ^ @Linnea: re-ran code and uploaded data with fix for NO3 as N. Thanks!
 
 Linnea 03/10/22: Completed formatting NEON and data from EDIC that Daniel sent via email on 2-16. Only 2 of those 8 datasets were appropriate for our use. I confirmed with Uche that he is working on this assignment today. Next steps for data organization team will be to determine minimum observations per site. 
+
+Daniel 03/17/22: Cleaned and uploaded NRC data. Some issues
+N.B.!!!! For the NRC data set following parameters have issues:
+- Calcium: doesn't exist in data set.
+- Chloride: only dissolved fraction present.
+- Sodium: only dissolved fraction present.
+- Potassium: only dissolved fraction present.
+- Magneisum is the sum of the particulate and dissolved fractions.
+- Assuming following vars are already converted to N based on names and prior information: AMMONIA DISSOLVED MG/L N, 
+- Particulate P calculated as TP - Dissolved P
+Lots of dissolved N that I did not include in data tidying.
