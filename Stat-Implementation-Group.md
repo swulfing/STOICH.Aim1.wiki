@@ -23,3 +23,26 @@ Results from the above will be presented to the group as a PowerPoint presentati
 3. David: Initial model fitting.
 
 ---
+
+### Data loading/existing analysis
+
+Copied and pasted from email sent by LRock 0n 24/03/2022
+
+Here’s some info to pull the data so we can all begin working on the PP for April 8!!
+To see all the data, open the STOICH.Aim1 project and run this line of code:  source("Code/masterDataVARIABLES.R"). This takes about 1 min 25 seconds to run, could just be my machine but the csv files are pretty large.
+After running, your environment will be populated with the following objects:
+1. ALL_CNP
+1.1. This has DOC, NO3, and PO4 for every site and every collection date.Technically, this dataset is not “tidy” because DOC, NO3, and PO4 are columns.
+2. ALL_CNP_VARS
+2.1.This has same data as ALL_CNP plus 36 other variables (ions, other forms C, N, P, temp, etc.)
+3. observations.per.site.of.CNP
+3.1. Gives a count of observations (concurrently collected DOC, NO3, PO4) at each site. 
+4. prop.sites
+4.1. This dataset tells you the proportion of sites that have each variable. It also provides units for each variable. E.g., 100% of our sites include DOC, NO3, and PO4 (duh), 93.6% include pH, 92.6% include NH4, and so on.
+5. stats.per.site
+5.1.gives median, mean, and standard deviation of DOC, NO3, and PO4 at each site. 
+6. Values:
+6.1. number.lakes
+6.2. number.rivers
+6.3. number.sites
+
